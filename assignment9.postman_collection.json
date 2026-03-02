@@ -1,0 +1,413 @@
+{
+  "info": {
+    "_postman_id": "3da63c07-7977-4195-9b5a-ef85c2b51e63",
+    "name": "assignment9",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51123833",
+    "_collection_link": "https://go.postman.co/collection/51123833-3da63c07-7977-4195-9b5a-ef85c2b51e63?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "USERS",
+      "item": [
+        {
+          "name": "signup",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"name\":\"hala\",\r\n\"email\":\"hala@.com\",\r\n\"password\":\"ggvvdfgr\",\r\n\"phoneNumber\":\"01102562586\",\r\n\"age\":26\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/auth/signup",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "signup"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "AU",
+                "value": "",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdXAiOiI2OWExYTJjM2Y3MWI3OGRkY2ZkMzRkMDQiLCJpYXQiOjE3NzIzMzg0OTgsImV4cCI6MTc3MjM0MjA5OH0.9efVgK30IuW7eIdEkxLzQVahGuMAT-3vypB-j8cOL18",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"name\":\"hala\",\r\n\"email\":\"hal@.com\",\r\n\"password\":\"ggvvdfgr\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/auth/login",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "updateEmail",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"name\":\"omar\",\r\n\"email\":\"mer@.com\",\r\n\"age\":26\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/auth/update",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "update"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getUser",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWE0N2VhYjExYzcxMDhkZjhmNWJiMDgiLCJpYXQiOjE3NzIzODgwMTYsImV4cCI6MTc3MjM5MTYxNn0.5mHwEyzeZSmE38B0KWNb-uP8gRtjbHzpg-_qkY6TevI",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:3000/auth/get",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "get"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "deletedUser",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWE0N2JkNjQyOTM3NzQxZjZlOTIzNTEiLCJpYXQiOjE3NzIzODczMTcsImV4cCI6MTc3MjM5MDkxN30.PMbCAREWXMegOE2LTSRHAQEN2gmGd7KMxlxTotsSLEQ",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/auth/delete",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "delete"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "NOTES",
+      "item": [
+        {
+          "name": "newNote",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "AU",
+                "value": "",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWE0ODlmNDEyNzkyY2U2OGJlMmViOTgiLCJpYXQiOjE3NzIzOTQ4MDQsImV4cCI6MTc3MjM5ODQwNH0.z3uNBqT4mNXIS1GF1XSPPgnXHgvzOiRKSeh_LFWbHco",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"title\":\"Notes2\",\r\n\"content\":\"this content for note2\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/notes/create",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "create"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "updateAll",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWE0ODlmNDEyNzkyY2U2OGJlMmViOTgiLCJpYXQiOjE3NzIzOTQ4MDQsImV4cCI6MTc3MjM5ODQwNH0.z3uNBqT4mNXIS1GF1XSPPgnXHgvzOiRKSeh_LFWbHco",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"content\":\"new updated\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/notes/update",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "update"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "deletNote",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "AU",
+                "value": "",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWE0ODlmNDEyNzkyY2U2OGJlMmViOTgiLCJpYXQiOjE3NzIzOTg3ODYsImV4cCI6MTc3MjQwMjM4Nn0.f3oWoEhgGb4hHMWSKYUPRle3ucpxCbSrQhEtj98rVyA",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/notes/delete",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "delete"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getUser",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "AU",
+                "value": "",
+                "type": "text",
+                "disabled": true
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWE1MWRhNzA4YmQyYzEwOWI1ZDQ4MDIiLCJpYXQiOjE3NzI0Mjg3NTQsImV4cCI6MTc3MjQzMjM1NH0.xhhKRuMzreaLk1Zv1jzJhyJzz_blqCH5Oa1z3wICKFU",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/notes/69a5164968adf178f28951e9",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "69a5164968adf178f28951e9"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getByContent",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "AU",
+                "value": "",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWE1MWRhNzA4YmQyYzEwOWI1ZDQ4MDIiLCJpYXQiOjE3NzI0Mjg3NTQsImV4cCI6MTc3MjQzMjM1NH0.xhhKRuMzreaLk1Zv1jzJhyJzz_blqCH5Oa1z3wICKFU",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://127.0.0.1:3000/notes/delete-all",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "delete-all"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
